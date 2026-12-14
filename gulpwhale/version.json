@@ -1,0 +1,5 @@
+{
+  "_note": "Gulp Whale update policy (game/scripts/gw_update_gate.gd). Below min_build = forced update, below latest_build = recommended. Change only after the store shows the new build.",
+  "min_build": 100,
+  "latest_build": 100
+}
